@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="description" content="W styczniu 2027 endpoint MCP Power BI zostanie domyślnie włączony, jeśli nie był skonfigurowany." />
+<title>Power BI: endpoint MCP zostanie domyślnie włączony | 1sec.pl</title>
+<link rel="icon" href="../fav.ico" type="image/x-icon">
+<link rel="stylesheet" href="style1.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<style>
+.doc-links{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.doc-links a{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px 14px;border-radius:14px;border:1px solid var(--stroke);background:rgba(255,255,255,.03);font-size:14.5px;font-weight:600;line-height:1.5}
+.doc-links a i{color:#a78bfa}
+.status-alert{border-left:4px solid #f59e0b;background:linear-gradient(180deg,rgba(245,158,11,.10),rgba(255,255,255,.03))}
+.status-alert .eyebrow{color:#fbbf24}
+.action-list{display:grid;gap:12px;margin-top:16px}
+.action-item{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;padding:14px;border-radius:16px;border:1px solid var(--stroke);background:rgba(255,255,255,.03)}
+.action-item i{margin-top:3px;color:#a78bfa}
+.action-item b{display:block;margin-bottom:4px;color:#fff}
+.action-item span{color:var(--muted);font-size:14px;line-height:1.6}
+@media (max-width:980px){.card-top{min-height:auto}}
+@media (max-width:480px){.back-home .btn{width:100%;justify-content:center}}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="topbar">
+<a class="back-link" href="../index.html"><i class="fa-solid fa-arrow-left"></i><span>Powrót do Security Hub</span></a>
+<span class="pill"><i class="fa-brands fa-microsoft"></i>Power BI · MC1579699</span>
+</div>
+<section class="hero glass">
+<div class="hero-grid">
+<div>
+<div class="hero-label"><i class="fa-solid fa-diagram-project"></i>Power BI · informacja dla administratorów</div>
+<h1>Power BI: endpoint serwera MCP zostanie domyślnie włączony</h1>
+<p class="lead">W styczniu 2027 Microsoft domyślnie włączy ustawienie tenantu pozwalające korzystać z endpointu Power BI Model Context Protocol. Zmiana obejmie organizacje, które nie skonfigurowały wcześniej tego ustawienia.</p>
+</div>
+<div class="hero-side">
+<div class="signal">
+<div class="signal-title"><span class="dot"></span>Najważniejsze informacje</div>
+<div class="mini-chips"><div class="mini-chip">Start: początek stycznia 2027</div><div class="mini-chip">Koniec: połowa stycznia 2027</div><div class="mini-chip">Fabric admin portal</div><div class="mini-chip">MC1579699</div></div>
+</div>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="highlight">
+<h2>Co się zmienia?</h2>
+<p>Jeśli ustawienie „Users can use the Power BI Model Context Protocol server endpoint” nie zostało skonfigurowane, Microsoft włączy je domyślnie. Jeśli organizacja ustawiła je wcześniej, dotychczasowy wybór zostanie zachowany.</p>
+</div>
+</section>
+<section class="section">
+<div class="section-head"><div><h2>Do czego służy endpoint MCP?</h2><p class="section-desc">Power BI Authoring MCP server udostępnia agentom AI narzędzia do tworzenia i edytowania modeli semantycznych Power BI w obszarach roboczych Fabric.</p></div></div>
+<div class="grid-2">
+<article class="card"><div class="card-top"><div class="eyebrow">Agenci AI</div><h3>Tworzenie i edycja modeli</h3><p>Serwer Power BI Authoring MCP pozwala agentom AI tworzyć i edytować modele semantyczne Power BI w obszarach roboczych Fabric.</p></div></article>
+<article class="card status-alert"><div class="card-top"><div class="eyebrow">Warunek działania</div><h3>Ustawienie tenantu musi być włączone</h3><p>Endpoint działa tylko wtedy, gdy aktywne jest ustawienie „Users can use the Power BI Model Context Protocol server endpoint”.</p></div></article>
+<article class="card"><div class="card-top"><div class="eyebrow">Klienci AI</div><h3>Połączenie z Power BI przez MCP</h3><p>Po włączeniu ustawienia użytkownicy mogą łączyć klientów AI, takich jak GitHub Copilot, z modelami semantycznymi Power BI przez MCP.</p></div></article>
+<article class="card tldr"><div class="eyebrow">Wcześniejsza konfiguracja</div><h3>Wybrana opcja pozostanie bez zmian</h3><p>Jeśli administrator wcześniej włączył, wyłączył lub ograniczył ustawienie, Microsoft zachowa ten wybór.</p></article>
+</div>
+</section>
+<section class="section">
+<div class="section-head"><div><h2>Harmonogram</h2><p class="section-desc">Globalne wdrożenie opisane w komunikacie <strong>MC1579699</strong>.</p></div></div>
+<div class="timeline">
+<div class="step"><div class="step-no">1</div><div><h3>Początek stycznia 2027</h3><p>Rozpoczęcie wdrażania zmiany w ramach ogólnej dostępności na całym świecie.</p></div></div>
+<div class="step"><div class="step-no">2</div><div><h3>Połowa stycznia 2027</h3><p>Planowane zakończenie globalnego wdrożenia.</p></div></div>
+</div>
+</section>
+<section class="section">
+<div class="section-head"><div><h2>Wpływ na organizację</h2><p class="section-desc">Znaczenie zmiany zależy od tego, czy ustawienie endpointu MCP zostało już skonfigurowane.</p></div></div>
+<div class="grid-2">
+<article class="card"><div class="card-top"><div class="eyebrow">Brak konfiguracji</div><h3>Endpoint zostanie włączony</h3><p>Użytkownicy będą mogli łączyć klientów AI z modelami semantycznymi Power BI przez MCP.</p></div></article>
+<article class="card"><div class="card-top"><div class="eyebrow">Ustawienie skonfigurowane</div><h3>Microsoft zachowa wybór</h3><p>Zmiana domyślna nie zastąpi decyzji administratora zapisanej przed wdrożeniem.</p></div></article>
+</div>
+</section>
+<section class="section">
+<div class="section-head"><div><h2>Zalecane działania</h2><p class="section-desc">Sprawdź ustawienie przed wdrożeniem, jeśli chcesz wyłączyć endpoint lub ograniczyć dostęp do wybranych grup zabezpieczeń.</p></div></div>
+<div class="action-list">
+<div class="action-item"><i class="fa-solid fa-circle-check" style="margin-right: 8px;"></i><div><b>Pozostaw ustawienie bez zmian</b><span>Nie musisz wykonywać żadnych działań, jeśli użytkownicy mają korzystać z endpointu Power BI MCP.</span></div></div>
+<div class="action-item"><i class="fa-solid fa-shield-halved" style="margin-right: 8px;"></i><div><b>Wyłącz lub ogranicz dostęp</b><span>W Fabric admin portal przejdź do Tenant settings i wyłącz „Users can use the Power BI Model Context Protocol server endpoint” albo ogranicz je do wskazanych grup zabezpieczeń.</span></div></div>
+</div>
+</section>
+<section class="section">
+<div class="highlight"><h2>Zgodność i źródło</h2><p>Microsoft nie wskazał szczególnych kwestii zgodności. Organizacja powinna ocenić zmianę zgodnie z własnymi wymaganiami.</p><div class="doc-links">
+<a href="https://admin.microsoft.com/AdminPortal/home#/MessageCenter/:/messages/MC1579699?MCLinkSource=MajorUpdate" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i>Komunikat MC1579699 w centrum administracyjnym Microsoft 365</a>
+</div></div>
+</section>
+<div class="back-home"><a class="btn secondary" href="../index.html"><i class="fa-solid fa-house"></i>Wróć do Security Hub</a></div>
+<footer>© <span id="year"></span> <a href="https://1sec.pl" class="footer-link">1sec.pl</a> • Microsoft 365 Security</footer>
+</div>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
