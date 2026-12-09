@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+<html lang="pl">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="Od 9 grudnia 2026 modele Claude w Copilot będą domyślnie dostępne w UE. Sprawdź ustawienia." name="description"/>
+<title>Copilot: modele Claude domyślnie włączone w UE | 1sec.pl</title>
+<link href="../fav.ico" rel="icon" type="image/x-icon"/>
+<link href="style1.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
+<style>
+.doc-links{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.doc-links a{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px 14px;border-radius:14px;border:1px solid var(--stroke);background:rgba(255,255,255,.03);font-size:14.5px;font-weight:600;line-height:1.5;overflow-wrap:anywhere}
+.doc-links a i{color:#a78bfa}
+.status-alert{border-left:4px solid #f59e0b;background:linear-gradient(180deg,rgba(245,158,11,.10),rgba(255,255,255,.03))}
+.status-alert .eyebrow{color:#fbbf24}
+.action-list{display:grid;gap:12px;margin-top:16px}
+.action-item{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;padding:14px;border-radius:16px;border:1px solid var(--stroke);background:rgba(255,255,255,.03)}
+.action-item i{margin-top:3px;color:#a78bfa}
+.action-item b{display:block;margin-bottom:4px;color:#fff}
+.action-item span{color:var(--muted);font-size:14px;line-height:1.6}
+.hero-label,.pill,.topbar,.section-head,.back-link{flex-wrap:wrap;white-space:normal}
+h1,h2,h3,p,a,span{overflow-wrap:anywhere}
+@media (max-width:980px){.card-top{min-height:auto}}
+@media (max-width:480px){.back-home .btn{width:100%;justify-content:center}.hero{padding:22px 16px}.hero-label{border-radius:16px}.pill{justify-content:center}.section-head{margin-top:48px}}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="topbar"><a class="back-link" href="../index.html"><i class="fa-solid fa-arrow-left" style="margin-right: 8px;"></i><span>Powrót do Security Hub</span></a><span class="pill"><i class="fa-brands fa-microsoft" style="margin-right: 8px;"></i>Microsoft Copilot · MC1546438</span></div>
+<section class="hero glass"><div class="hero-grid"><div><div class="hero-label"><i class="fa-solid fa-robot" style="margin-right: 8px;"></i>Copilot · informacja dla administratorów</div><h1>Modele Claude w Copilot domyślnie włączone w UE</h1><p class="lead">Od 9 grudnia 2026 Microsoft udostępnia obsługiwane modele Claude w granicach EU Data Boundary. W organizacjach, które nie wybrały wcześniej ustawień Anthropic, dostęp zostanie domyślnie włączony dla wszystkich użytkowników.</p></div><div class="hero-side"><div class="signal"><div class="signal-title"><span class="dot"></span>Najważniejsze informacje</div><div class="mini-chips"><div class="mini-chip">9 grudnia 2026</div><div class="mini-chip">Claude Opus 5.5 i Sonnet 5.5</div><div class="mini-chip">UE i EFTA</div><div class="mini-chip">MC1546438</div></div></div></div></div></section>
+<section class="section"><div class="highlight"><h2>Co się zmienia?</h2><p>Microsoft wprowadza wybór lokalizacji przetwarzania przez modele Claude: <strong>Models hosted within the EU</strong> albo <strong>Models hosted within and outside the EU</strong>. Pierwsza opcja ogranicza dostęp do obsługiwanych modeli hostowanych w UE. Brak wcześniejszego wyboru oznacza automatyczne włączenie Claude dla wszystkich użytkowników z opcją przetwarzania w UE.</p></div></section>
+<section class="section"><div class="section-head"><div><h2>Jak zmienią się ustawienia?</h2><p class="section-desc">Skutek zależy od wcześniejszej konfiguracji dostawcy Anthropic.</p></div></div><div class="grid-2">
+<article class="card status-alert"><div class="card-top"><div class="eyebrow">Brak wyboru</div><h3>Włączenie dla wszystkich</h3><p>Microsoft ustawi <strong>All users</strong> i <strong>Models hosted within the EU</strong>. Nie trzeba nic robić, jeśli taki dostęp jest akceptowany.</p></div></article>
+<article class="card"><div class="card-top"><div class="eyebrow">Claude już włączony</div><h3>Dotychczasowy dostęp pozostaje</h3><p>Przypisania użytkowników i grup nie zmieniają się. Domyślnie wybrana będzie opcja <strong>Models hosted within and outside the EU</strong>.</p></div></article>
+<article class="card"><div class="card-top"><div class="eyebrow">Tylko aplikacje Microsoft 365</div><h3>Opcja zostaje wycofana</h3><p>Dotychczasowy dostęp wyłącznie w aplikacjach Microsoft 365 zmieni się na <strong>All users</strong> z modelami hostowanymi w UE i poza nią.</p></div></article>
+<article class="card tldr"><div class="card-top"><div class="eyebrow">Claude wyłączony</div><h3>Blokada zostaje zachowana</h3><p>Jeśli administrator wyłączył modele Claude, Microsoft uszanuje tę decyzję.</p></div></article>
+</div></section>
+<section class="section"><div class="section-head"><div><h2>Gdzie przetwarzane są dane?</h2><p class="section-desc">EU Data Boundary dotyczy kwalifikujących się organizacji z UE i EFTA.</p></div></div><div class="grid-2">
+<article class="card"><div class="card-top"><div class="eyebrow">Modele w UE</div><h3>Przetwarzanie w EU Data Boundary</h3><p>Przy wyborze <strong>Models hosted within the EU</strong> obsługiwane modele Claude działają w UE. Na start są to Claude Opus 5.5 i Claude Sonnet 5.5.</p></div></article>
+<article class="card status-alert"><div class="card-top"><div class="eyebrow">Ważny wyjątek</div><h3>Flex routing</h3><p>Jeśli organizacja zezwala na flex routing, w okresach dużego obciążenia wnioskowanie może odbywać się poza EU Data Boundary, nawet przy wyborze modeli hostowanych w UE.</p></div></article>
+<article class="card"><div class="card-top"><div class="eyebrow">Modele poza UE</div><h3>Szerszy wybór modeli</h3><p>Opcja <strong>Models hosted within and outside the EU</strong> dopuszcza modele niedostępne jeszcze w UE. Ich przetwarzanie nie jest objęte zobowiązaniem EU Data Boundary.</p></div></article>
+<article class="card"><div class="card-top"><div class="eyebrow">Ochrona danych</div><h3>Anthropic jako podprocesor</h3><p>Modele Claude w Copilot są objęte ochroną danych przedsiębiorstwa Microsoft oraz odpowiednimi warunkami produktowymi i DPA, z wyjątkami opisanymi w dokumentacji Microsoft. Oddzielne ustawienie dotyczy modeli Anthropic z retencją danych.</p></div></article>
+</div></section>
+<section class="section"><div class="section-head"><div><h2>Harmonogram</h2><p class="section-desc">Aktualizacja komunikatu MC1546438 z 8 grudnia 2026.</p></div></div><div class="timeline"><div class="step"><div class="step-no">1</div><div><h3>8 grudnia 2026</h3><p>Microsoft aktualizuje komunikat o modele hostowane w UE i nowy wybór lokalizacji.</p></div></div><div class="step"><div class="step-no">2</div><div><h3>Od 9 grudnia 2026</h3><p>Rozpoczyna się wdrażanie ustawień i dostępności obsługiwanych modeli Claude w UE. Opcja ograniczenia wyłącznie do aplikacji Microsoft 365 zostaje wycofana.</p></div></div></div></section>
+<section class="section"><div class="section-head"><div><h2>Co powinien zrobić administrator?</h2><p class="section-desc">Sprawdź ustawienia, szczególnie jeśli dostęp do modeli AI ma być ograniczony.</p></div></div><div class="action-list">
+<div class="action-item"><i class="fa-solid fa-gear" style="margin-right: 8px;"></i><div><b>Otwórz ustawienia Anthropic</b><span>Microsoft 365 admin center → Copilot → Settings → View all → AI providers operating as Microsoft subprocessors → Anthropic.</span></div></div>
+<div class="action-item"><i class="fa-solid fa-location-dot" style="margin-right: 8px;"></i><div><b>Wybierz lokalizację modeli</b><span>Wskaż <strong>Models hosted within the EU</strong> albo <strong>Models hosted within and outside the EU</strong>. Sprawdź również ustawienie flex routing.</span></div></div>
+<div class="action-item"><i class="fa-solid fa-shield-halved" style="margin-right: 8px;"></i><div><b>Ogranicz lub wyłącz dostęp</b><span>Wybierz <strong>Specific users and groups</strong> lub <strong>No users</strong>, a następnie <strong>Save</strong>. Zmiana wymaga roli AI Administrator lub Global Administrator.</span></div></div>
+<div class="action-item"><i class="fa-solid fa-circle-info" style="margin-right: 8px;"></i><div><b>Poinformuj odpowiednie zespoły</b><span>Przekaż informację zespołowi wsparcia i osobom odpowiedzialnym za zgodność.</span></div></div>
+</div></section>
+<section class="section"><div class="highlight"><h2>Dokumentacja i źródła</h2><p>Zmiana dotyczy dostępu do modeli Anthropic w Microsoft Copilot, w tym środowisk Copilot Studio. Szczegóły należy sprawdzić w komunikacie Microsoft i dokumentacji.</p><div class="doc-links">
+<a href="https://admin.microsoft.com/AdminPortal/home#/MessageCenter/:/messages/MC1546438?MCLinkSource=MajorUpdate" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 8px;"></i>Komunikat MC1546438 w Microsoft 365 admin center</a>
+<a href="https://learn.microsoft.com/copilot/implement/connect-to-ai-subprocessor" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 8px;"></i>Claude models from Anthropic in Microsoft Online Services</a>
+<a href="https://learn.microsoft.com/en-us/privacy/eudb/eu-data-boundary-learn" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 8px;"></i>EU Data Boundary</a>
+<a href="https://www.microsoft.com/en-us/copilot/blog/2026/11/05/bringing-claude-models-in-microsoft-copilot-into-the-eu-data-boundary" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 8px;"></i>Microsoft: Claude w EU Data Boundary</a>
+<a href="https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 8px;"></i>Microsoft Data Protection Addendum</a>
+</div></div></section>
+<div class="back-home"><a class="btn secondary" href="../index.html"><i class="fa-solid fa-house" style="margin-right: 8px;"></i>Wróć do Security Hub</a></div><footer>© <span id="year"></span> <a class="footer-link" href="https://1sec.pl">1sec.pl</a> • Microsoft 365 Security</footer>
+</div>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
